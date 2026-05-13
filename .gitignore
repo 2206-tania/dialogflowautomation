@@ -1,0 +1,26 @@
+.env
+.env.local
+.env.*.local
+shl-interviewer-370706-3fd104301745-new 2.json
+shl-interviewer-*.json
+Prat_SIA_Dialogues.xlsx
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
+
+# Editor swap files
+*.swp
+*.swo
